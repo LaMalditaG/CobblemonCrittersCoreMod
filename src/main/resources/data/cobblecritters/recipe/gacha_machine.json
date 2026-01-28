@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "CBC",
+    "ADA"
+  ],
+  "key": {
+    "A": {"item": "minecraft:iron_block"},
+    "B": {"tag": "c:rods"},
+    "C": {"tag": "c:glass_blocks"},
+    "D": {"item": "minecraft:dispenser"}
+  },
+  "result": {
+    "id": "casinorocket:gacha_machine"
+  }
+}

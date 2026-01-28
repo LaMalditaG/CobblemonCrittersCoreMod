@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.cobblecritters.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+        "VillagerMixin",
+        "ChipTableMixin",
+        "SlotMachineMixin",
+        "GachaMachineMixin",
+        "PokemonGachaMachineMixin",
+        "EventGachaMachineMixin",
+        "PlushiesGachaMachineMixin",
+        "BlackjackTableMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

@@ -1,0 +1,5 @@
+classTweaker v1 named
+
+accessible field net/minecraft/world/level/block/state/BlockBehaviour$Properties destroyTime F
+#accessible field net/andrespr/casinorocket/block/ModBlocks CHIP_TABLE Lnet/minecraft/world/level/block/Block;
+#mutable field net/andrespr/casinorocket/config/CasinoChipsConfig$ChipPrices basicChip I

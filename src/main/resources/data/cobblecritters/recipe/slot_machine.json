@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "AAA",
+    "BCB",
+    "ADA"
+  ],
+  "key": {
+    "A": {"item": "minecraft:gold_block"},
+    "B": {"tag": "c:ingots/iron"},
+    "C": {"item": "minecraft:glowstone"},
+    "D": {"item": "minecraft:dispenser"}
+  },
+  "result": {
+    "id": "casinorocket:slot_machine"
+  }
+}

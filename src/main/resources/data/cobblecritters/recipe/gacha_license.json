@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CAC",
+    "ABA",
+    "CAC"
+  ],
+  "key": {
+    "A": {"item": "minecraft:gold_block"},
+    "B": {"item": "minecraft:paper"},
+    "C": {"tag": "cobblemon:poke_balls"}
+  },
+  "result": {
+    "id": "cobblecritters:gacha_license"
+  }
+}
